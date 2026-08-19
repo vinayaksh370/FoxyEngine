@@ -1,8 +1,7 @@
 # FoxyEngine
 
-A C++20 Vulkan rendering engine built from scratch using vk-hpp RAII bindings and NVRHI abstraction. Learning graphics programming the right way: understand the API, then let the tools do what they're good at.
-
-**Why vk-hpp RAII + NVRHI?** Because manual Vulkan is a synchronization nightmare. RAII handles resource cleanup automatically, NVRHI abstracts away the boilerplate for pipelines/buffers/textures, and you keep the parts that matter: architecture, debugging, shipping.
+A C++20 Vulkan rendering engine built from scratch using vk-hpp RAII bindings and NVRHI abstraction. 
+RAII handles resource cleanup automatically, NVRHI abstracts away the boilerplate for pipelines/buffers/textures, and you keep the parts that matter: architecture, debugging, shipping.
 
 ## What's Built
 
@@ -24,13 +23,6 @@ A C++20 Vulkan rendering engine built from scratch using vk-hpp RAII bindings an
 - **Logging**: spdlog
 - **UI**: Dear ImGui
 - **Architecture**: Walnut (Core/App split) + Donut + Kohi Engine patterns
-
-## Building
-
-```bash
-cmake -B build -S .
-cmake --build build
-```
 
 ## Project Structure
 

@@ -32,6 +32,7 @@ set(NVRHI_WITH_DX12 OFF CACHE BOOL "" FORCE)
 set(NVRHI_WITH_VULKAN ON CACHE BOOL "" FORCE)
 add_subdirectory(nvrhi)
 
+add_subdirectory(vendor/vk-bootstrap)
 add_subdirectory(vendor/glfw)
 add_subdirectory(vendor/glm)
 add_subdirectory(vendor/spdlog)

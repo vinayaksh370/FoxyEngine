@@ -45,7 +45,7 @@ int main()
         Foxy::Application app(spec);
 
         app.PushLayer<PINKLAYER>();
-        app.PushLayer<ExampleLayer>();
+        // app.PushLayer<ExampleLayer>();
         app.Run();
     //}
     //catch (const std::exception& e)

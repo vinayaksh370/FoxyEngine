@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="VcsDirectoryMappings">
+    <mapping directory="" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/nvrhi" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/vendor/glfw" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/vendor/glm" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/vendor/imgui" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/vendor/spdlog" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/vendor/stb" vcs="Git" />
+  </component>
+</project>

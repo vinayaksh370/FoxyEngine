@@ -50,7 +50,7 @@ static GLFWwindow*                      m_Window = nullptr;
 static bool                             m_FramebufferResized = false;
 
 static vk::detail::DynamicLoader m_dynamicLoader;
-void initDispatchLoader(); // Dynamic Dispatch Loader
+// void initDispatchLoader(); // Dynamic Dispatch Loader
 
 static vk::raii::Context                m_Context;                      // Loads its own constructor
 static vk::raii::Instance               m_Instance = nullptr;           // Connection to Vulkan API
